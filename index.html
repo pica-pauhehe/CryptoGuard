@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoGuard | Gerador & Analisador de Senhas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">⚡ Crypto<span>Guard</span></div>
+        <p>A sua Linha de Defesa contra Hackers e Ataques Cibernéticos.</p>
+    </header>
+
+    <main class="main-container">
+        <section class="card display-section">
+            <h2>Analise ou Gere sua Senha</h2>
+            <p class="subtitle">Digite uma senha para testar a força ou use o gerador automático abaixo.</p>
+            
+            <div class="password-box">
+                <input type="text" id="password-input" placeholder="Digite ou gere uma senha..." autocomplete="off">
+                <button id="copy-btn" title="Copiar Senha"><i class="fas fa-copy"></i></button>
+            </div>
+
+            <div class="strength-meter">
+                <div class="meter-status">
+                    <span>Status: <strong id="strength-text" class="status-empty">Aguardando...</strong></span>
+                </div>
+                <div class="meter-bar"><div id="meter-fill"></div></div>
+                <p id="feedback-text" class="feedback">Insira pelo menos 6 caracteres para começar a análise.</p>
+            </div>
+        </section>
+
+        <section class="card config-section">
+            <h3><i class="fas fa-sliders-h"></i> Ajustes do Gerador</h3>
+            
+            <div class="length-container">
+                <label for="length-slider">Comprimento: <span id="length-val">14</span> caracteres</label>
+                <input type="range" id="length-slider" min="6" max="32" value="14">
+            </div>
+
+            <div class="options-grid">
+                <label class="option-checkbox">
+                    <input type="checkbox" id="uppercase" checked>
+                    <span>ABC (Maiúsculas)</span>
+                </label>
+                <label class="option-checkbox">
+                    <input type="checkbox" id="lowercase" checked>
+                    <span>abc (Minúsculas)</span>
+                </label>
+                <label class="option-checkbox">
+                    <input type="checkbox" id="numbers" checked>
+                    <span>123 (Números)</span>
+                </label>
+                <label class="option-checkbox">
+                    <input type="checkbox" id="symbols" checked>
+                    <span>#$& (Símbolos)</span>
+                </label>
+            </div>
+
+            <button id="generate-btn"><i class="fas fa-magic"></i> Criar Senha Inquebrável</button>
+        </section>
+
+        <section class="card faq-section">
+            <h3><i class="fas fa-question-circle"></i> Perguntas Frequentes</h3>
+            <div class="faq-item">
+                <h4>O que faz uma senha ser realmente "Indestrutível"?</h4>
+                <p>Uma combinação longa (mais de 14 caracteres) misturando letras maiúsculas, minúsculas, números e símbolos especiais de forma totalmente aleatória.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Vocês salvam as minhas senhas?</h4>
+                <p>Não! Todo o processo de geração e análise é feito localmente no seu próprio navegador. Nenhum dado é enviado para servidores externos.</p>
+            </div>
+        </section>
+
+        <section class="card contact-section">
+            <h3><i class="fas fa-envelope"></i> Ficou com alguma dúvida?</h3>
+            <p>Precisa de suporte ou quer sugerir melhorias? Mande uma mensagem para nós!</p>
+            <form id="contact-form">
+                <input type="text" placeholder="Seu Nome" required>
+                <input type="email" placeholder="Seu E-mail" required>
+                <textarea placeholder="Sua dúvida ou sugestão..." rows="4" required></textarea>
+                <button type="submit" class="btn-secondary">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="terms-box">
+                <h4><i class="fas fa-gavel"></i> Termo de Responsabilidade</h4>
+                <p>O <strong>CryptoGuard</strong> é uma ferramenta puramente informativa e educacional projetada para ajudar os usuários a criarem senhas mais robustas. Embora sigamos rígidos padrões algorítmicos para avaliar a segurança, não garantimos imunidade total contra ataques, engenharia social ou vazamentos em plataformas de terceiros. A segurança e a guarda das senhas geradas são de inteira responsabilidade do usuário.</p>
+            </div>
+            <p class="copyright">&copy; 2026 CryptoGuard. Protegendo sua jornada digital.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
